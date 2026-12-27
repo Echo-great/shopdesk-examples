@@ -1,14 +1,19 @@
-# 小店工具箱 · 商品图批处理、A4 送货单、订单对账
+# 小店工具箱 · 商品图处理、送货单、对账和拣货
 
-一家文具店上新时收到了三种尺寸的图片，发货时要打印 25 行明细，月底还有一笔订单分两次到账。这里用模拟数据演示每一步的结果。**图片、表格和离线样例均可免费查看。**
+[![一张图看懂四款工具的模拟结果](samples/overview.png)](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.1/shopdesk-demo.html)
 
-[下载离线演示，展开查看三页送货单](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.0/shopdesk-demo.html) · [爱发电店铺](https://ifdian.net/a/shopdesktools)
+**[下载四款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.1/shopdesk-demo.html)**　·　[模拟数据](samples)　·　[四款对照图](samples/share.png)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)
 
-| 需要做什么 | 先看样例 | 正式版单价 |
-| --- | --- | ---: |
-| 把横图和竖图统一成方图 | [800 × 800 成图](samples/notebook-1.jpg) | [商品图批量改尺寸 ¥6.90](https://ifdian.net/item/2cf2119801d811f2ab6952540083324c) |
-| 把表格排成带签收栏的送货单 | [25 行模拟明细](samples/delivery-25.csv) | [A4 送货单生成器 ¥9.90](https://ifdian.net/item/135cca0c01d811f2abe852540083324c) |
-| 核对订单与收款，找出少收和多笔记录 | [导出的待核表](samples/check.csv) | [订单对账助手 ¥12.90](https://ifdian.net/item/e908d33601d711f28474525400c8052f) |
+不用提交订单，也不用登录就能看样例。下载后用电脑浏览器打开 HTML，展开 25 行送货单，或试着勾选两张拣货清单。下面也有同一组结果，手机上可直接往下看。
+
+| 你遇到的问题 | 免费看结果 | 电脑离线版 · 单独购买 |
+| --- | --- | --- |
+| 横图和竖图怎么统一成方图，又不切掉文字？ | [看方图](samples/notebook-1.jpg) | [商品图批量改尺寸 ¥6.90](https://ifdian.net/item/2cf2119801d811f2ab6952540083324c) |
+| 25 行商品打印出来，末页有合计和签收栏吗？ | [看明细](samples/delivery-25.csv) | [A4 送货单生成器 ¥9.90](https://ifdian.net/item/135cca0c01d811f2abe852540083324c) |
+| 一笔少收 1 元，另一笔分两次付清，怎么找？ | [看差异](samples/check.csv) | [订单对账助手 ¥12.90](https://ifdian.net/item/e908d33601d711f28474525400c8052f) |
+| 好几单买同款，去货架上到底拿几个？ | [看汇总](samples/pick-total.csv) | [批量拣货与分装 ¥9.90](https://ifdian.net/item/480b1cb601df11f2a25552540083324c) |
+
+**购买前请核对**　四款独立售卖，均为电脑离线版，人工发货。两款价格都是 ¥9.90，请按商品名和上表的对应链接选择。如果爱发电未显示商品名或介绍，请先等详情完整显示再付款。
 
 ## 01 · 三种尺寸，统一成 800 × 800
 
@@ -49,8 +54,22 @@
 
 正式版按订单号汇总。可粘贴两张表或读取 CSV，不直接读取 xlsx。使用自己的数据时请先保留原表，无需上传到这里。
 
+## 04 · 两单都要米白帆布袋，一趟拿几个？
+
+[6 行订单明细](samples/pick-orders.csv)里，0001 要 2 个米白帆布袋，0002 要 3 个。拿货时看[汇总备货单](samples/pick-total.csv)，包装时再切到[按单分装清单](samples/pick-per-order.csv)。
+
+| 货位 | 商品和规格 | 0001 | 0002 | 0003 | 一次备齐 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| A01 | 帆布袋 · 米白 | 2 | 3 | 0 | **5** |
+| A02 | 帆布袋 · 深蓝 | 0 | 1 | 1 | **2** |
+| B03 | 挂件 · 橙色 | 1 | 0 | 2 | **3** |
+| 合计 | | **3** | **4** | **3** | **10** |
+
+下载上方演示，可以分别勾选备货和分装进度。正式版支持粘贴表格或导入 CSV，每批最多 5000 行。请先去掉已取消、已退款和已发货的订单。请在刷新前分别导出两张清单。工具不连接店铺或扣减库存。
+
 ## 使用与交付
 
-- **免费样例** · 下载 [shopdesk-demo.html](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.0/shopdesk-demo.html) 后用浏览器打开。只展示固定样例，无需安装或登录，不含正式版程序。也可以直接浏览 [samples](samples)。
-- **正式版** · 在[爱发电店铺](https://ifdian.net/a/shopdesktools)按需单买当前版本。电脑新版 Chrome 或 Edge 可用，文件在本机处理。
-- **人工发货** · 付款后请用下单账号在爱发电私信店主，注明商品名，核对订单后确认 ZIP 接收方式。请预留处理时间。不要在公开评论中发订单、账单或个人资料。
+- 免费演示内含固定样例，无需上传资料。CSV 编号含前导零时，请将编号列按文本导入。
+- 正式版支持处理自己的数据。一次购买交付所选商品的当前版本，解压 ZIP 后用电脑新版 Chrome 或 Edge 打开，文件在本机处理。
+- 确认商品详情后通过爱发电购买。付款后请用下单账号在爱发电私信店主，注明商品名，核单后确认 ZIP 接收方式。请预留人工处理时间。
+- 如有格式疑问，请只描述列名和文件类型。请勿在公开讨论中发布真实订单、账单或个人信息。
