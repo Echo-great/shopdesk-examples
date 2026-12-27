@@ -2,7 +2,7 @@
 
 ![小店工具箱免费模拟案例](samples/cases.png)
 
-**[看表格和制图教程](guide.md)　·　[下载订单与拣货演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.1/shopdesk-demo.html)　·　[全部模拟文件](samples)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
+**[下载十款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.2/shopdesk-10-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
 
 手机可直接往下看案例。电脑可下载示例文件核对结果。所有数据均为虚构，正式版在电脑本机处理你自己的资料，按款购买、人工发货。
 
@@ -19,6 +19,7 @@
 | 07　两位嘉宾姓名相同，怎样分开做请柬？ | [一张成图](samples/invite-1.jpg) | [批量邀请函制图助手 ¥12.90](https://ifdian.net/item/bced366201f411f2be5d525400c8052f) |
 | 08　两份库存表的同一货号，分别写了 8 和 5。该留哪条？ | [五张结果表](samples/stock-result.xlsx) | [多表合并去重助手 ¥12.90](https://ifdian.net/item/fbe48a4601f411f29bb8525400c8052f) |
 | 09　按清单给 PDF 改名，遇到多个编号怎么办？ | [改名对照](samples/pdf-index.csv) | [PDF 清单归档助手 ¥12.90](https://ifdian.net/item/263e5e0201f511f29321525400c8052f) |
+| 10　有一批商品卡，怎样交一份 Excel 和按货号命名的原图？ | [商品清单和对照](samples/items.xlsx) | [商品图录入助手 ¥12.90](https://ifdian.net/item/6a0c6f7601f911f2a760525400c8052f) |
 
 ## 01 · 三种尺寸，统一成 800 × 800
 
@@ -122,6 +123,19 @@
 | scan_05.pdf | 扫描图，无可读文字 | 手动指定 |
 
 [看归档步骤](samples/pdffile-guide.png)。正式版按文字型 PDF 的正文匹配，导出的都是副本，扫描件需人工指定。分发前请逐份检查原件。
+
+## 10 · 三张商品卡，交一份 Excel 和三张按货号命名的图片
+
+| 01 · 收纳盒 | 02 · 帆布袋 | 03 · 玻璃杯 |
+| :---: | :---: | :---: |
+| ![收纳盒商品卡](samples/card-1.png) | ![帆布袋商品卡](samples/card-2.png) | ![玻璃杯商品卡](samples/card-3.png) |
+| A001.png · ¥19.90 | A002.png · ¥29.00 | A003.png · ¥16.50 |
+
+[查看核对后的商品清单和文件对照表](samples/items.xlsx)　·　[查看操作示例](samples/picentry-guide.png)
+
+实测这三张清晰的模拟卡片时，离线识别把「米白色」读成了「米日色」，还把杯子图案当成品名的一部分。对照原图修改并逐张确认后才导出。点开上面的 Excel 可以看到修正结果，第二张工作表保留原文件名和新路径。
+
+一图一款，限静态 JPG、PNG，每批最多 80 张。可手动录入，也可按原文件名从已有表格补齐。简体中文和英文印刷体识别只作草稿，不能代替校对。相同货号会提示处理，交付的原图副本保留拍摄信息。
 
 ## 使用与交付
 
