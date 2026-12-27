@@ -4,7 +4,7 @@
 
 **[下载 14 款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/shopdesk-14-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
 
-**门店实测**　[7 条报价如何变成 3 张价签](pricing.md)　·　[看去掉进价的东店分表](samples/east-prices.xlsx)　·　[下载 A4 价签样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)
+**门店案例**　[发订单前，怎样把进价留在自己手里？](split.md)　·　[7 条报价如何变成 3 张价签](pricing.md)　·　[下载 A4 价签样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)
 
 **免费试填**　[下载 500 行库存登记空表](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/inventory-template.xlsx)　·　[看 5 行模拟回表](samples/inventory-input.csv)　·　[对照 7 处问题](samples/inventory-issues.csv)
 
@@ -25,7 +25,7 @@
 | 09　按清单给 PDF 改名，遇到多个编号怎么办？ | [改名对照](samples/pdf-index.csv) | [PDF 清单归档助手 ¥12.90](https://ifdian.net/item/263e5e0201f511f29321525400c8052f) |
 | 10　有一批商品卡，怎样交一份 Excel 和按货号命名的原图？ | [商品清单和对照](samples/items.xlsx) | [商品图录入助手 ¥12.90](https://ifdian.net/item/6a0c6f7601f911f2a760525400c8052f) |
 | 11　带下拉的 Excel 收回来，重号、无效日期和漏填在哪？ | [7 处问题](samples/inventory-issues.csv) | [Excel 填表查错助手 ¥9.90](https://ifdian.net/item/c4a4b7e601fd11f294bc52540083324c) |
-| 12　总表 6 行，怎么给两家店发 5 行，还能去掉进价？ | [东店分表](samples/east-orders.xlsx) | [Excel 按列拆表助手 ¥9.90](https://ifdian.net/item/ae45e09c020211f2b07352540083324c) |
+| 12　总表 6 行，怎么给两家店发 5 行，还能去掉进价？ | [两份分表对照](split.md) | [Excel 按列拆表助手 ¥9.90](https://ifdian.net/item/ae45e09c020211f2b07352540083324c) |
 | 13　同款供应商报 19 和 20 元，怎样避免错改价格？ | [核对报告](samples/price-review.xlsx) | [Excel 货号调价助手 ¥12.90](https://ifdian.net/item/f5271dfa020211f28864525400c8052f) |
 | 14　按商品份数做 A4 价格标签，如何加现有条码？ | [看 6 张价签](samples/labels-preview.png) | [A4 商品价签排版助手 ¥9.90](https://ifdian.net/item/21ad01aa020311f2815152540083324c) |
 
