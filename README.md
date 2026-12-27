@@ -4,7 +4,9 @@
 
 **[下载四款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.1/shopdesk-demo.html)**　·　[模拟数据](samples)　·　[四款对照图](samples/share.png)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)
 
-不用提交订单，也不用登录就能看样例。下载后用电脑浏览器打开 HTML，展开 25 行送货单，或试着勾选两张拣货清单。下面也有同一组结果，手机上可直接往下看。
+**[不下载，直接看图文教程](guide.md)**　先用两张模拟表找出少收的 1 元，再按货位和规格算出要备的商品数量。教程附 Excel 公式、A4 打印设置和方图补边方法。
+
+下载后用电脑浏览器打开 HTML，展开 25 行送货单，或试着勾选两张拣货清单。下面也有同一组结果，手机上可直接往下看。
 
 | 你遇到的问题 | 免费看结果 | 电脑离线版 · 单独购买 |
 | --- | --- | --- |
