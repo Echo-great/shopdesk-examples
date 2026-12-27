@@ -1,12 +1,14 @@
-# 小店工具箱 · Excel 库存模板、商品图、订单与 PDF
+# 小店工具箱 · Excel 库存、商品图、调价、价签与订单
 
 ![小店工具箱免费模拟案例](samples/cases.png)
 
-**[下载十一款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/shopdesk-11-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
+**[下载 14 款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/shopdesk-14-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
+
+**门店实测**　[7 条报价如何变成 3 张价签](pricing.md)　·　[看去掉进价的东店分表](samples/east-prices.xlsx)　·　[下载 A4 价签样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)
 
 **免费试填**　[下载 500 行库存登记空表](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/inventory-template.xlsx)　·　[看 5 行模拟回表](samples/inventory-input.csv)　·　[对照 7 处问题](samples/inventory-issues.csv)
 
-手机可直接往下看案例或保存[长图](samples/share-11.png)。电脑可下载示例文件核对结果。所有数据均为虚构，正式版在电脑本机处理你自己的资料，按款购买、人工发货。
+手机可直接往下看案例或保存[长图](samples/share-14.png)。电脑可下载示例文件核对结果。所有数据均为虚构，正式版在电脑本机处理你自己的资料，按款购买、人工发货。
 
 > **购买提醒**　如爱发电提示创作者尚未认证、只显示金额或缺少详情，请等页面能核对商品名称、型号和价格后再付款。有多款同价，请勿按金额猜选或用主页赞助代替商品订单。
 
@@ -23,6 +25,9 @@
 | 09　按清单给 PDF 改名，遇到多个编号怎么办？ | [改名对照](samples/pdf-index.csv) | [PDF 清单归档助手 ¥12.90](https://ifdian.net/item/263e5e0201f511f29321525400c8052f) |
 | 10　有一批商品卡，怎样交一份 Excel 和按货号命名的原图？ | [商品清单和对照](samples/items.xlsx) | [商品图录入助手 ¥12.90](https://ifdian.net/item/6a0c6f7601f911f2a760525400c8052f) |
 | 11　带下拉的 Excel 收回来，重号、无效日期和漏填在哪？ | [7 处问题](samples/inventory-issues.csv) | [Excel 填表查错助手 ¥9.90](https://ifdian.net/item/c4a4b7e601fd11f294bc52540083324c) |
+| 12　总表 6 行，怎么给两家店发 5 行，还能去掉进价？ | [东店分表](samples/east-orders.xlsx) | [Excel 按列拆表助手 ¥9.90](https://ifdian.net/item/ae45e09c020211f2b07352540083324c) |
+| 13　同款供应商报 19 和 20 元，怎样避免错改价格？ | [核对报告](samples/price-review.xlsx) | [Excel 货号调价助手 ¥12.90](https://ifdian.net/item/f5271dfa020211f28864525400c8052f) |
+| 14　按商品份数做 A4 价格标签，如何加现有条码？ | [看 6 张价签](samples/labels-preview.png) | [A4 商品价签排版助手 ¥9.90](https://ifdian.net/item/21ad01aa020311f2815152540083324c) |
 
 ## 01 · 三种尺寸，统一成 800 × 800
 
@@ -155,6 +160,43 @@
 5 行数据里有 3 行需要复核，共 [7 个单元格](samples/inventory-issues.csv)。重复货号的两行都标出来，保留原始数据供核对。
 
 这份固定空表可以直接试填。需要换成自己的字段、选项和日期范围，或回收后批量检查，可用正式版生成新表并保存规则。最多 16 列、3000 行。一次核对一份文件，只读 XLSX 首张可见工作表，也支持 CSV、TSV 和粘贴。隐藏行和全空行会跳过。
+
+## 12 · Excel 按列拆分成独立文件，先去掉内部进价
+
+[模拟总表](samples/shop-orders.csv)中有 6 条记录。将内部进价设为不导出，按门店拆分。[东店的 3 行](samples/east-orders.xlsx)和[西店的 2 行](samples/west-orders.xlsx)各自独立，缺少店名的 U301 留在店主自查表中。
+
+| 分组 | 单号 | 交给谁 |
+| --- | --- | --- |
+| 东门店 | D101、D102、D103 | 仅发东门店分表 |
+| 西门店 | X201、X202 | 仅发西门店分表 |
+| 为空 | U301 | 先确认店名 |
+
+[看拆分步骤](samples/splitdesk-guide.png)。可选一至两列，最多 1 万行、200 个有效分组。输出数据值，可隐藏文件名中的分组名。核对报告包含跨店资料，请勿发送整个压缩包。
+
+## 13 · 两表按 SKU 更新价格，哪些行要保留原价？
+
+[6 条原价](samples/price-before.csv)和[7 条报价](samples/supplier.csv)按货号匹配。默认没有勾选任何改价。本次只选常规变化，结果如下。
+
+| 货号 | 原价（元） | 供方新报价（元） | 输出（元） | 原因 |
+| --- | ---: | ---: | ---: | --- |
+| 0012 | 8.90 | 9.50 | **9.50** | 已勾选 |
+| 0013 | 29.00 | 45.00 | 29.00 | 涨幅约 55%，暂缓 |
+| 0014 | 12.00 | 12.00 | 12.00 | 未变化 |
+| 0015 | 16.50 | — | 16.50 | 未找到 |
+| 0016 | 18.00 | 19.00 / 20.00 | 18.00 | 新表重复 |
+| 0017 | 9.00 | 8.999 | 9.00 | 单价精度有误 |
+
+[新价表](samples/price-after.xlsx)只改了 1 行。[内部核对报告](samples/price-review.xlsx)还列出新表多出的 0099。请先确认商品规格、计量单位和税率。[看调价步骤](samples/pricepair-guide.png)。每表最多 1 万行。正式版另存数据值，不连店铺或更改线上售价。
+
+## 14 · A4 商品价签与 EAN-13 条码排版
+
+这是一份独立的[模拟价签表](samples/labels.csv)。三款商品的打印份数分别为 2、1、3，合计 6 张。样例的 952 开头编码只用于演示。
+
+![六张含条码的 A4 价签预览](samples/labels-preview.png)
+
+[下载这页 PDF 样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/labels-a4.pdf)　·　[看打印位置](samples/label-layout.xlsx)　·　[看操作步骤](samples/tagprint-guide.png)　·　[试读三个工具配合的门店案例](pricing.md)
+
+正式版每批最多 300 行、12 页。8 格和 15 格可使用自备 EAN-13 码，32 格只放文字。输出为图像型 PDF，适合普通 A4 纸裁切。条码检查位数和校验位，不分配编码。请按实际大小先试印一页并用自己的设备核对。
 
 ## 使用与交付
 
