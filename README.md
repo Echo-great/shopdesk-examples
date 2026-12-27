@@ -1,10 +1,12 @@
-# 小店工具箱 · 商品图、Excel、订单与 PDF
+# 小店工具箱 · Excel 库存模板、商品图、订单与 PDF
 
 ![小店工具箱免费模拟案例](samples/cases.png)
 
-**[下载十款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.2/shopdesk-10-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
+**[下载十一款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/shopdesk-11-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
 
-手机可直接往下看案例。电脑可下载示例文件核对结果。所有数据均为虚构，正式版在电脑本机处理你自己的资料，按款购买、人工发货。
+**免费试填**　[下载 500 行库存登记空表](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/inventory-template.xlsx)　·　[看 5 行模拟回表](samples/inventory-input.csv)　·　[对照 7 处问题](samples/inventory-issues.csv)
+
+手机可直接往下看案例或保存[长图](samples/share-11.png)。电脑可下载示例文件核对结果。所有数据均为虚构，正式版在电脑本机处理你自己的资料，按款购买、人工发货。
 
 > **购买提醒**　如爱发电提示创作者尚未认证、只显示金额或缺少详情，请等页面能核对商品名称、型号和价格后再付款。有多款同价，请勿按金额猜选或用主页赞助代替商品订单。
 
@@ -20,6 +22,7 @@
 | 08　两份库存表的同一货号，分别写了 8 和 5。该留哪条？ | [五张结果表](samples/stock-result.xlsx) | [多表合并去重助手 ¥12.90](https://ifdian.net/item/fbe48a4601f411f29bb8525400c8052f) |
 | 09　按清单给 PDF 改名，遇到多个编号怎么办？ | [改名对照](samples/pdf-index.csv) | [PDF 清单归档助手 ¥12.90](https://ifdian.net/item/263e5e0201f511f29321525400c8052f) |
 | 10　有一批商品卡，怎样交一份 Excel 和按货号命名的原图？ | [商品清单和对照](samples/items.xlsx) | [商品图录入助手 ¥12.90](https://ifdian.net/item/6a0c6f7601f911f2a760525400c8052f) |
+| 11　带下拉的 Excel 收回来，重号、无效日期和漏填在哪？ | [7 处问题](samples/inventory-issues.csv) | [Excel 填表查错助手 ¥9.90](https://ifdian.net/item/c4a4b7e601fd11f294bc52540083324c) |
 
 ## 01 · 三种尺寸，统一成 800 × 800
 
@@ -137,9 +140,25 @@
 
 一图一款，限静态 JPG、PNG，每批最多 80 张。可手动录入，也可按原文件名从已有表格补齐。简体中文和英文印刷体识别只作草稿，不能代替校对。相同货号会提示处理，交付的原图副本保留拍摄信息。
 
+## 11 · Excel 库存登记模板和回表查错
+
+[下载带下拉的空表](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/inventory-template.xlsx)　·　[看模拟回表](samples/inventory-input.csv)　·　[下载实际核对报告](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/inventory-check.xlsx)　·　[查看操作图](samples/formcheck-guide.png)
+
+这张表按一款商品一条记录设计，日期限 2026 到 2027 年。仓库可以选「一仓」「二仓」「门店」。填表时直接在 D2 选一个仓库，再试试把数量填成 1.5。复制粘贴可能绕过输入限制，回表时还要复查。
+
+| 原表位置 | 发现什么 | 建议核实 |
+| --- | --- | --- |
+| B3、B4 | 两条货号都是 0013 | 确认是重复登记，还是要按仓库分别记账 |
+| A4、D4 | 2026 年没有 2 月 29 日，三仓也不在选项里 | 找填写人确认日期和仓库 |
+| C5、E5、F5 | 品名空白，数量 1.5，单价 19.999 | 补全品名，确认计量单位和价格精度 |
+
+5 行数据里有 3 行需要复核，共 [7 个单元格](samples/inventory-issues.csv)。重复货号的两行都标出来，保留原始数据供核对。
+
+这份固定空表可以直接试填。需要换成自己的字段、选项和日期范围，或回收后批量检查，可用正式版生成新表并保存规则。最多 16 列、3000 行。一次核对一份文件，只读 XLSX 首张可见工作表，也支持 CSV、TSV 和粘贴。隐藏行和全空行会跳过。
+
 ## 使用与交付
 
-- 示例仅展示固定结果。导入 CSV 时把编号列设置为文本以保留前导零。下载 HTML 后用电脑浏览器打开。
+- 免费空表可直接试填，其余示例展示固定结果。导入 CSV 时把编号列设置为文本以保留前导零。下载 HTML 后用电脑浏览器打开。
 - 正式版一次购买对应的当前版本，完整解压 ZIP 后用新版桌面 Chrome 或 Edge 打开。自助工具不含人工代做或定制。
 - 商品详情确认无误再下单。已购买请用下单账号在爱发电私信商品名，店主核单后确认 ZIP 接收方式，请预留人工处理时间。
 - 咨询时只需描述列名、文件类型和预期结果。请勿在公开讨论里上传真实订单、个人信息或客户文件。
