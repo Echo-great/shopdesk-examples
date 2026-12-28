@@ -2,7 +2,7 @@
 
 ![小店工具箱免费模拟案例](samples/cases.png)
 
-**[下载 14 款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/shopdesk-14-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
+**[下载 14 款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/shopdesk-14-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[English samples](examples.en.md)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
 
 **门店案例**　[发订单前，怎样把进价留在自己手里？](split.md)　·　[7 条报价如何变成 3 张价签](pricing.md)　·　[下载 A4 价签样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)
 
@@ -120,7 +120,7 @@
 
 ## 09 · 给 5 份 PDF 改名，3 份为什么单独放？
 
-[改名对照](samples/pdf-index.csv)保留了文件原名、匹配情况和新路径。只有正文编号唯一对应的 2 份归档，另外 3 份需要查看原件。
+[模拟清单](samples/pdf-references.csv)中有 3 个编号，每个编号对应一个新文件名和分类。[改名对照](samples/pdf-index.csv)保留了文件原名、匹配情况和新路径。只有正文编号唯一对应的 2 份归档，另外 3 份需要查看原件。
 
 | 文件 | 读到的内容 | 处理 |
 | --- | --- | --- |
@@ -128,7 +128,7 @@
 | scan_02.pdf | SD-021 | 退货单 / 021_林间书屋.pdf |
 | scan_03.pdf | 同时出现两个编号 | 核对后指定 |
 | scan_04.pdf | SD-0081 | 不能按 SD-008 归档 |
-| scan_05.pdf | 扫描图，无可读文字 | 手动指定 |
+| scan_05.pdf | 图片中可见 SD-033，没有文字层 | 查看原件后手动指定 |
 
 [看归档步骤](samples/pdffile-guide.png)。正式版按文字型 PDF 的正文匹配，导出的都是副本，扫描件需人工指定。分发前请逐份检查原件。
 
