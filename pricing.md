@@ -1,6 +1,13 @@
 # 收到 7 条报价，东门店该打印哪 3 张价签？
 
-![东门店两张杯垫价签、一张方格本价签](samples/east-labels.png)
+供应商给同一个收纳盒报了 19 元和 20 元。这次两个都没选，先保留 18 元。整张表只改了杯垫一款的单价。
+
+<details open>
+<summary>18 秒模拟演示，点击可收起。下方有逐步说明和实际导出的文件。</summary>
+
+![核对报价后只改杯垫价格，分出东店两款商品，最后得到两张杯垫价签和一张方格本价签](samples/price-to-labels.gif)
+
+</details>
 
 [下载 A4 样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)　·　[查看门店原表](samples/branches.csv)　·　[查看供应商报价](samples/supplier.csv)　·　[回到 14 个小店案例](README.md)
 
@@ -35,6 +42,8 @@
 ## 最后按打印份数排版
 
 把东店文件中的「打印份数」选为份数列，选择标准 3 列 × 5 行和松绿配色。这里没有条码，选纯文字。每份杯垫是两只装，印两张标价 9.50 元的价签。方格本另印一张。打印份数和库存数量是两个字段。
+
+![实际导出的东门店价签，软木杯垫两张、方格本一张](samples/east-labels.png)
 
 [查看最终 PDF](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)。使用 A4 纵向、实际大小试印，核对规格、单价和裁切位置后再批量处理。
 

@@ -4,7 +4,7 @@
 
 **[下载 14 款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/shopdesk-14-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[English samples](examples.en.md)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
 
-**门店案例**　[发订单前，怎样把进价留在自己手里？](split.md)　·　[7 条报价如何变成 3 张价签](pricing.md)　·　[下载 A4 价签样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)
+**门店案例**　[发订单前，怎样把进价留在自己手里？](split.md)　·　[18 秒看 7 条报价如何变成 3 张价签](pricing.md)　·　[下载 A4 价签样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)
 
 **免费试填**　[下载 500 行库存登记空表](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/inventory-template.xlsx)　·　[看 5 行模拟回表](samples/inventory-input.csv)　·　[对照 7 处问题](samples/inventory-issues.csv)
 
