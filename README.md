@@ -1,6 +1,6 @@
 # 小店工具箱 · Excel 带图报价、选款册、PDF 转表与订单处理
 
-**[免费下载带图报价单 XLSX](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/quote.xlsx)　·　[试用 18 个离线案例](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/shopdesk-18-cases.html)　·　[手机看选购长图](samples/share-18.png)　·　[English](examples.en.md)**
+**[免费下载带图报价单 XLSX](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/quote.xlsx)　·　[手机看选购手册 PDF](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/shopdesk-guide.pdf)　·　[试用 18 个离线案例](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/shopdesk-18-cases.html)　·　[English](examples.en.md)**
 
 ![Excel 报价试填。两只杯子每只 26.50 元，另加一个 34.80 元的托盘，合计 87.80 元。](samples/quote-cover.png)
 
@@ -9,6 +9,8 @@
 想先发图给客户挑款，可以看[无价选款册](samples/lookbook.pdf)。如果手里只有一份 PDF，先判断是[一页多款的商品画册](samples/catalog-source.pdf)还是[能选中文字的清单](samples/supply.pdf)。两者的处理方法不同。
 
 ## 按手头的工作选工具
+
+手机上可以先看[一张图对照 18 款单价](samples/share-18.png)。[下载 5 页选购手册](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/shopdesk-guide.pdf)后可以离线阅读。联网时，点手册里的工具名看样例，点价格核对单品详情。
 
 所有样例使用虚构资料，可直接查看或下载。[18 个案例的离线演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/shopdesk-18-cases.html)是一个约 9.4 MB 的 HTML 文件，用新版电脑 Chrome 或 Edge 打开，可按任务搜索。正式版按款出售，单款 **6.90～12.90 元**，处理自己的文件用哪款选哪款。[爱发电店铺](https://ifdian.net/a/shopdesktools) · [全部样例](samples)
 
