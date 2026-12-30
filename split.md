@@ -2,7 +2,7 @@
 
 总表里有 6 行订单，东店只能拿 3 行，西店只能拿 2 行。有一行暂时不知道属于哪家店。下面用虚构的订货记录演示，手机直接看对照表即可。
 
-[下载 6 行总表 CSV](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/shop-orders.csv)　·　[东店 Excel](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-orders.xlsx)　·　[西店 Excel](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/west-orders.xlsx)　·　[全部 14 个免费案例](README.md)
+[下载 6 行总表 CSV](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/shop-orders.csv)　·　[东店 Excel](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-orders.xlsx)　·　[西店 Excel](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/west-orders.xlsx)　·　[全部 18 个免费案例](README.md)
 
 ## 先看总表
 

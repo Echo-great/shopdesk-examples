@@ -1,16 +1,33 @@
-# 小店工具箱 · Excel 库存、商品图、调价、价签与订单
+# 小店工具箱 · Excel 带图报价、选款册、PDF 转表与订单处理
 
-![小店工具箱免费模拟案例](samples/cases.png)
+**[免费下载带图报价单 XLSX](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/quote.xlsx)　·　[试用 18 个离线案例](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/shopdesk-18-cases.html)　·　[手机看选购长图](samples/share-18.png)　·　[English](examples.en.md)**
 
-**[下载 14 款免费演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/shopdesk-14-cases.html)　·　[看表格和制图教程](guide.md)　·　[全部模拟文件](samples)　·　[English samples](examples.en.md)　·　[爱发电店铺](https://ifdian.net/a/shopdesktools)**
+![Excel 报价试填。两只杯子每只 26.50 元，另加一个 34.80 元的托盘，合计 87.80 元。](samples/quote-cover.png)
 
-**门店案例**　[发订单前，怎样把进价留在自己手里？](split.md)　·　[18 秒看 7 条报价如何变成 3 张价签](pricing.md)　·　[下载 A4 价签样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)
+打开报价表，在黄色的 **G2 填 2、G3 填 1**。表格重算后应显示 **3 件、87.80 元**。把 G2 改成 1，再看总额是否变成 61.30 元。[看完整结果](samples/quote-preview.png) · [图解怎样按货号配图](quote.md)
 
-**免费试填**　[下载 500 行库存登记空表](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/inventory-template.xlsx)　·　[看 5 行模拟回表](samples/inventory-input.csv)　·　[对照 7 处问题](samples/inventory-issues.csv)
+想先发图给客户挑款，可以看[无价选款册](samples/lookbook.pdf)。如果手里只有一份 PDF，先判断是[一页多款的商品画册](samples/catalog-source.pdf)还是[能选中文字的清单](samples/supply.pdf)。两者的处理方法不同。
 
-手机可直接往下看案例或保存[长图](samples/share-14.png)。电脑可下载示例文件核对结果。所有数据均为虚构，正式版在电脑本机处理你自己的资料，按款购买、人工发货。
+## 按手头的工作选工具
+
+所有样例使用虚构资料，可直接查看或下载。[18 个案例的离线演示](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/shopdesk-18-cases.html)是一个约 9.4 MB 的 HTML 文件，用新版电脑 Chrome 或 Edge 打开，可按任务搜索。正式版按款出售，单款 **6.90～12.90 元**，处理自己的文件用哪款选哪款。[爱发电店铺](https://ifdian.net/a/shopdesktools) · [全部样例](samples)
 
 > **购买提醒**　如爱发电提示创作者尚未认证、只显示金额或缺少详情，请等页面能核对商品名称、型号和价格后再付款。有多款同价，请勿按金额猜选或用主页赞助代替商品订单。
+
+### 本次新增的 4 款
+
+| 想做什么 | 先看效果 | 爱发电单品页 |
+| --- | --- | --- |
+| 16　表格配上商品图，客户自己填数量和算金额 | [带图报价样表](samples/quote.xlsx) · [效果](samples/quote-preview.png) | [Excel 带图报价助手 ¥12.90](https://ifdian.net/item/e47a72b2043311f2be5752540083324c) |
+| 17　先挑款再报价，手机和 A4 各发哪一版？ | [无价手机版](samples/lookbook.pdf) · [标价 A4](samples/lookbook-a4.pdf) | [商品选款册排版助手 ¥9.90](https://ifdian.net/item/c4c6141c043d11f2a57c52540083324c) |
+| 15　从供应商整页画册裁出 8 张按货号命名的单品图 | [两页原稿](samples/catalog-source.pdf) · [图片和清单 ZIP](samples/catalog-crops.zip) | [商品画册拆图助手 ¥9.90](https://ifdian.net/item/7693e2b0043311f2947f525400c8052f) |
+| 18　把 PDF 文字表格按页转为 Excel，保留 0021、空格与库存 0 | [分列图解](pdf-table.md) · [合并结果](samples/supply-merged.png) | [PDF 逐页转表助手 ¥12.90](https://ifdian.net/item/e8269864043d11f29d0552540083324c) |
+
+### 表格、制图、备货与发货
+
+[发订单前如何去掉进价列](split.md) · [18 秒看 7 条报价变成 3 张价签](pricing.md) · [下载 A4 价签样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf) · [表格和制图教程](guide.md)
+
+[下载 500 行库存登记空表](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.3/inventory-template.xlsx) · [看 5 行模拟回表](samples/inventory-input.csv) · [对照 7 处问题](samples/inventory-issues.csv)
 
 | 你的任务 | 模拟结果 | 爱发电单品页 |
 | --- | --- | --- |
@@ -198,9 +215,23 @@
 
 正式版每批最多 300 行、12 页。8 格和 15 格可使用自备 EAN-13 码，32 格只放文字。输出为图像型 PDF，适合普通 A4 纸裁切。条码检查位数和校验位，不分配编码。请按实际大小先试印一页并用自己的设备核对。
 
+## 15–17 · 从商品画册到选款和订货
+
+供应商的画册每页有 4 款，按格裁切后得到 8 张单品图。若已有图片和表格，可直接做选款册或报价单。客户只挑款时发无价版，需要下单时再发可填写数量的 Excel。隐藏价格列之前，也请检查图片上有没有价签。
+
+[看三步图](samples/catalog-workflow.png) · [手机选款册第 1 页](samples/lookbook-1.jpg) · [下载原始带图样表](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/quote.xlsx) · [带图版和本地链接版怎么选](quote.md)
+
+## 18 · 两页 PDF 供货清单转成 Excel
+
+先试着选中并复制 PDF 中的一行表格。可复制的规则横排文字可以按页分列，扫描件和照片不适用。下图的 0024 没填规格，价格仍为 89.00 元。0028 的库存为 0。
+
+![合并后有八行商品，原页码、货号、规格和库存可以逐项核对](samples/supply-merged.png)
+
+[分列和检查方法](pdf-table.md) · [两张工作表](samples/supply-pages.xlsx) · [带原页码的合并表](samples/supply-merged.xlsx)
+
 ## 使用与交付
 
-- 免费空表可直接试填，其余示例展示固定结果。导入 CSV 时把编号列设置为文本以保留前导零。下载 HTML 后用电脑浏览器打开。
+- 报价样表和库存空表可以试填，其他示例提供固定结果。导入 CSV 时把编号列设置为文本以保留前导零。演示不收集客户资料。
 - 正式版一次购买对应的当前版本，完整解压 ZIP 后用新版桌面 Chrome 或 Edge 打开。自助工具不含人工代做或定制。
 - 商品详情确认无误再下单。已购买请用下单账号在爱发电私信商品名，店主核单后确认 ZIP 接收方式，请预留人工处理时间。
 - 咨询时只需描述列名、文件类型和预期结果。请勿在公开讨论里上传真实订单、个人信息或客户文件。

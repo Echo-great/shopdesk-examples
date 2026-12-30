@@ -1,8 +1,20 @@
 # Excel and PDF examples for small shops
 
-[All 14 examples in Chinese](README.md) · [Sample files](samples)
+[All 18 examples in Chinese](README.md) · [Try a quote workbook](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/quote.xlsx) · [Offline demo](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.8/shopdesk-18-cases.html) · [Sample files](samples)
 
-These three examples use fictional records. The desktop tools have a Chinese interface and process files locally. You can inspect the sample outputs here without installing anything.
+All examples use fictional records. The desktop tools have a Chinese interface and process files locally. You can inspect the sample outputs here without installing the paid tools.
+
+## Let a customer fill in quantities
+
+In the [Excel quote sample](samples/quote.xlsx), enter 2 in G2 and 1 in G3. Two mugs at ¥26.50 each and one tray at ¥34.80 total **¥87.80**. Change G2 to 1. The new total should be **¥61.30**. Use a desktop spreadsheet application that recalculates formulas. The sample excludes shipping.
+
+![Example order with editable yellow quantity cells and a calculated total](samples/quote-cover.png)
+
+If you start with a [two-page catalog](samples/catalog-source.pdf), the [split image archive](samples/catalog-crops.zip) contains eight images named by SKU and a reference sheet. Compare the [mobile lookbook without prices](samples/lookbook.pdf) with the [priced A4 version](samples/lookbook-a4.pdf). [Read the workflow in Chinese](quote.md).
+
+## Check a PDF table against its source pages
+
+Compare the [two-page supply list](samples/supply.pdf) with [one worksheet per page](samples/supply-pages.xlsx) and [one merged worksheet](samples/supply-merged.xlsx). SKU 0021 keeps its leading zeros. SKU 0024 has a blank specification and a unit price of ¥89.00. Stock for 0028 is zero. This workflow requires selectable text in a regular table. It does not perform OCR. [See the column guides](pdf-table.md).
 
 ## Product images to Excel
 

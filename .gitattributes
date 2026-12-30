@@ -1,0 +1,7 @@
+# Preserve the exact downloadable sample bytes across Windows and Unix.
+*.pdf binary
+*.xlsx binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.gif binary

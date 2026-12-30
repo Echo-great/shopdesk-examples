@@ -9,7 +9,7 @@
 
 </details>
 
-[下载 A4 样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)　·　[查看门店原表](samples/branches.csv)　·　[查看供应商报价](samples/supplier.csv)　·　[回到 14 个小店案例](README.md)
+[下载 A4 样张](https://github.com/Echo-great/shopdesk-examples/releases/download/v1.4/east-labels-a4.pdf)　·　[查看门店原表](samples/branches.csv)　·　[查看供应商报价](samples/supplier.csv)　·　[回到 18 个小店案例](README.md)
 
 这是一组模拟资料。门店原表有 6 款商品，供应商给了 7 行报价。两家店共用总表，进价留在总部。目标是只更新已经核实的价格，给东店发一份只含本店商品的表，再按份数做价签。下面三步使用的都是上一步实际导出的文件。
 
